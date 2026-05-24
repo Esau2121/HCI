@@ -1,0 +1,16 @@
+# 1. Archivos compilados (ejecutables)
+*.exe
+
+# 2. Archivos basura del sistema operativo
+desktop.ini
+*.ini
+
+# 3. Configuraciones locales de tu editor
+.vscode/
+
+# 4. Carpeta de salida (Builds)
+HandsOn4/output/
+
+# 5. Los códigos extra que NO quieres subir
+HandsOn4/rotation,.cpp
+HandsOn4/traslation.cpp
