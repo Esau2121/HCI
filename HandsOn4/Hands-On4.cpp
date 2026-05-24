@@ -22,7 +22,7 @@ int main()
 
     while (!WindowShouldClose())
     {
-        UpdateCamera(&camera, CAMERA_ORBITAL);
+            UpdateCamera(&camera, CAMERA_ORBITAL);
 
         float t = (float)GetTime();
 
